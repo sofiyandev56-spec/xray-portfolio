@@ -125,7 +125,7 @@
             interfaces in React, TypeScript and Three.js.
           </p>
           <p>
-            So far I've shipped four web applications and built two native iOS apps. I led a
+            So far I've shipped five web applications and built two native iOS apps. I led a
             six-person team at Smart India Hackathon 2026, and I'm looking for internships and
             project work in AI, web and iOS development.
           </p>
@@ -161,7 +161,7 @@
             <header class="work__intro">
               <h2 class="work__heading">Selected work</h2>
               <p>
-                Nine projects, each shown as a wireframe of what it is. Keep scrolling to
+                Ten projects, each shown as a wireframe of what it is. Keep scrolling to
                 move along the sheets; certificates are at the end.
               </p>
             </header>
@@ -241,6 +241,46 @@
                 <div><dt>Year</dt><dd>2026</dd></div>
                 <div><dt>Type</dt><dd>Full-stack web app</dd></div>
                 <div><dt>Built with</dt><dd>Next.js, FastAPI, Supabase</dd></div>
+              </dl>
+            </article>
+
+            <article class="sheet" data-horizontal-item>
+              <div class="sheet__drawing">
+                <!-- A flight search in a browser: the route as a dashed arc with a plane on it,
+                     an itemised fare, and the two rankings: cheapest and cheapest trusted. -->
+                <svg class="sheet__svg" viewBox="0 0 360 270" aria-hidden="true">
+                  <rect x="10" y="10" width="340" height="250" rx="14" />
+                  <line x1="10" y1="44" x2="350" y2="44" />
+                  <circle cx="30" cy="27" r="4" />
+                  <circle cx="46" cy="27" r="4" />
+                  <circle cx="62" cy="27" r="4" />
+                  <path d="M44 160 Q124 64 204 160" stroke-dasharray="4 6" />
+                  <circle cx="44" cy="160" r="6" />
+                  <circle cx="204" cy="160" r="6" />
+                  <path d="M110 104 L140 114 L110 124 L116 114 Z" />
+                  <rect x="230" y="64" width="102" height="124" rx="10" />
+                  <path d="M244 86 H300 M244 102 H316 M244 118 H292" />
+                  <path d="M244 140 H318" stroke-dasharray="3 4" />
+                  <path d="M244 160 H304" />
+                  <rect x="40" y="200" width="124" height="34" rx="17" />
+                  <rect x="178" y="200" width="124" height="34" rx="17" />
+                  <path d="M60 217 l8 8 l14 -16 M198 217 H280" />
+                </svg>
+              </div>
+              <div class="sheet__text">
+                <h3 class="sheet__title">FairFare</h3>
+                <p>
+                  A flight search for India that itemises every fare (base fare, airport taxes and
+                  seller fees, with no markup of its own) and ranks sellers twice: cheapest overall and
+                  cheapest you can trust. Hari had the idea and the first build; I redesigned it with
+                  a liquid-glass interface, wired in live fares, and hardened, tested and shipped it.
+                </p>
+                <a class="link" href="https://fairfare-neon.vercel.app" target="_blank" rel="noopener">Visit FairFare</a>
+              </div>
+              <dl class="sheet__block">
+                <div><dt>Year</dt><dd>2026</dd></div>
+                <div><dt>Type</dt><dd>Web app, built with Hari</dd></div>
+                <div><dt>Built with</dt><dd>Next.js, Tailwind CSS, FastAPI</dd></div>
               </dl>
             </article>
 
