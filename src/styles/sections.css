@@ -278,11 +278,22 @@
   background-position: center;
 }
 
+/*
+  The drawing fills whatever height the drawing row has left after the text, so a
+  longer description shrinks the drawing instead of pushing it over the title.
+  Taken out of flow like the certificate scans below; the viewBox keeps its shape.
+*/
+.sheet__drawing:has(> .sheet__svg) {
+  position: relative;
+}
+
 .sheet__svg {
-  height: 100%;
+  position: absolute;
+  inset: 2.25rem;
+  width: calc(100% - 4.5rem);
+  height: calc(100% - 4.5rem);
   max-height: 22rem;
-  width: auto;
-  max-width: 100%;
+  margin: auto;
   fill: none;
   stroke: var(--c-paper);
   stroke-width: 1.5;
